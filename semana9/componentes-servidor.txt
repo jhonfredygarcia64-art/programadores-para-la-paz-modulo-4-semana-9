@@ -1,0 +1,5 @@
+Sistema operativo: Es el software principal que administra el hardware del computador y permite ejecutar programas y aplicaciones. Además, gestiona recursos como la memoria, el almacenamiento y los dispositivos de entrada y salida.
+Node.js: Es un entorno de ejecución que permite ejecutar código JavaScript fuera del navegador. Se utiliza principalmente para desarrollar aplicaciones web y servidores rápidos y eficientes.
+Aplicación server.js: Es el archivo principal donde se escribe la lógica del servidor en una aplicación Node.js. Allí se configuran las rutas, el puerto y el comportamiento que tendrá la aplicación al recibir solicitudes.
+Puerto: Es un número que identifica el punto de comunicación por el que una aplicación recibe y envía datos en una red. Permite que varios servicios funcionen al mismo tiempo en un mismo equipo sin interferirse.
+Logs: Son registros que muestran información sobre el funcionamiento de una aplicación o sistema. Sirven para monitorear procesos, detectar errores y facilitar el mantenimiento y la solución de problemas.

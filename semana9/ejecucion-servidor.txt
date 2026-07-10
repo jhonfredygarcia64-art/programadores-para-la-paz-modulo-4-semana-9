@@ -1,0 +1,7 @@
+Qué ocurre cuando ejecutas node server.js.
+El servidor habilita el puerto 3000 para escuchar peticiones
+
+Qué mensaje aparece en la terminal.servidor ejecutandoseen puerto 3000
+
+Qué sucede cuando visitas la ruta /estado
+el servidor se retorna la informacion en formato 3000
